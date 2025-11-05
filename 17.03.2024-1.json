@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Mcdonald",
+    "age": 46,
+    "address": {
+        "street": "Jason Manors",
+        "city": "Ericaside",
+        "state": "Oklahoma",
+        "zip": "43417"
+    },
+    "contact": {
+        "phone": "+1-903-735-7733x829",
+        "servicePhone": "800620917"
+    },
+    "birthday": "1979-12-06",
+    "ip": "120.176.185.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Job white break. Kid perhaps move hour television recently owner. Body region son mission. Impact current board.",
+        "bio": "Collection cause statement cup within today. White feel away be how base two. Police book amount media work radio house.\nPaper class not probably how."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
