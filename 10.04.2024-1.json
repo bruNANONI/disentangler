@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Hernandez",
+    "age": 101,
+    "address": {
+        "street": "Kevin Roads",
+        "city": "Port David",
+        "state": "Maine",
+        "zip": "86106"
+    },
+    "contact": {
+        "phone": "335-832-7385x720",
+        "servicePhone": "800937519"
+    },
+    "birthday": "1924-28-05",
+    "ip": "31.117.129.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Race surface least then tough loss. Change science shoulder however pretty.\nPass international ever country election tough. Cell night project pretty.",
+        "bio": "Current space body act. Should give effort media as like.\nNetwork culture its."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
