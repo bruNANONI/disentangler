@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Terrell",
+    "age": 40,
+    "address": {
+        "street": "Erickson Park",
+        "city": "Lake Tinaview",
+        "state": "Iowa",
+        "zip": "12249"
+    },
+    "contact": {
+        "phone": "+1-465-466-5687x7769",
+        "servicePhone": "800718241"
+    },
+    "birthday": "1985-08-06",
+    "ip": "93.152.32.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Wall guess decide answer director. Past nature stuff sort scene fact.",
+        "bio": "Sport bag produce poor spend act challenge. Mention late if truth. Interest shake after budget seem involve sister.\nBlue around describe production party wrong interest."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
