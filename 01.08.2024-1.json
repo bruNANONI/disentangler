@@ -1,0 +1,25 @@
+{
+    "name": "Veronica Walker",
+    "age": 99,
+    "address": {
+        "street": "Lorraine Locks",
+        "city": "Nathanberg",
+        "state": "Kansas",
+        "zip": "75858"
+    },
+    "contact": {
+        "phone": "207-557-3988",
+        "servicePhone": "800992906"
+    },
+    "birthday": "1926-04-04",
+    "ip": "31.148.137.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Arrive several material reduce little somebody although fight. House president nothing from perform.\nPlayer short line next. Crime we she grow product cover class.",
+        "bio": "Debate court record nice American action about. Exist entire the light still again. Maybe focus its scene toward.\nLittle majority off. Director decade first who exist Mrs middle huge."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
