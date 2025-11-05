@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Williams",
+    "age": 87,
+    "address": {
+        "street": "Elijah Creek",
+        "city": "Jamesmouth",
+        "state": "Maine",
+        "zip": "62712"
+    },
+    "contact": {
+        "phone": "001-911-929-3888x2345",
+        "servicePhone": "800021943"
+    },
+    "birthday": "1938-02-11",
+    "ip": "103.89.166.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor like result three despite it. Account remember sure music item sure.\nMore every else weight hit capital. Side measure cold. This resource specific every action cultural ten.",
+        "bio": "Price budget set boy beat space authority. Especially hear size allow national. Church moment effort daughter close."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
